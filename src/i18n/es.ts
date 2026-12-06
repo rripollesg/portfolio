@@ -45,8 +45,17 @@ export const es: Dictionary = {
     phone: 'tel:+34644496436',
     email: 'mailto:r.ripolles@hotmail.com',
     linkedin: 'https://es.linkedin.com/in/raul-ripolles-75982310b',
-    skype: 'https://join.skype.com/profile/live:.cid.99a2052a690bb8b',
+    teams: 'https://teams.microsoft.com/l/chat/0/0?users=r.ripolles@hotmail.com',
     github: 'https://github.com/rripollesg',
+    vcard: 'assets/vcard/raul-ripolles.vcf',
+    vcardQr: 'assets/img/vcard-qr.webp',
+  },
+  contactCard: {
+    openQr: 'Código QR de contacto',
+    title: 'Guardar contacto',
+    hint: 'Escanea el QR para añadir la vCard en el móvil, o descárgala.',
+    download: 'Descargar vCard',
+    close: 'Cerrar',
   },
   nav: {
     home: 'Home',
@@ -100,7 +109,7 @@ export const es: Dictionary = {
       {
         question: '¿Cómo contactar?',
         answer:
-          'r.ripolles@hotmail.com · +34 644 496 436 · LinkedIn y GitHub en este sitio. CV en el menú lateral.',
+          'r.ripolles@hotmail.com · +34 644 496 436 · LinkedIn, GitHub y Teams en este sitio. QR/vCard en el menú lateral. CV descargable.',
       },
     ],
   },

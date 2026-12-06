@@ -57,8 +57,17 @@ export type Dictionary = {
     phone: string;
     email: string;
     linkedin: string;
-    skype: string;
+    teams: string;
     github: string;
+    vcard: string;
+    vcardQr: string;
+  };
+  contactCard: {
+    openQr: string;
+    title: string;
+    hint: string;
+    download: string;
+    close: string;
   };
   nav: {
     home: string;
