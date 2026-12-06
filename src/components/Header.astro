@@ -10,6 +10,8 @@ interface Props {
 const { t, locale } = Astro.props;
 const homeHref = locale === 'es' ? withBase('/') : withBase('/en/');
 const switchHref = withBase(t.nav.switchLangHref);
+const vcardHref = withBase(t.social.vcard);
+const vcardQrHref = withBase(t.social.vcardQr);
 ---
 
 <i class="bi bi-list mobile-nav-toggle d-xl-none" role="button" tabindex="0" aria-label="Menu"></i>
@@ -29,11 +31,23 @@ const switchHref = withBase(t.nav.switchLangHref);
       />
       <h1 class="text-light"><a href={homeHref}>{t.profile.name}</a></h1>
       <div class="social-links mt-3 text-center">
-        <a href={t.social.phone} class="facebook" aria-label="Phone"><i class="bx bx-phone"></i></a>
-        <a href={t.social.email} class="google-plus" aria-label="Email"><i class="fa fa-envelope"></i></a>
-        <a href={t.social.linkedin} class="linkedin" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
-        <a href={t.social.skype} class="twitter" aria-label="Skype"><i class="bx bxl-skype"></i></a>
-        <a href={t.social.github} class="github" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href={t.social.phone} class="facebook" aria-label="Phone"><i class="bx bx-phone" aria-hidden="true"></i></a>
+        <a href={t.social.email} class="google-plus" aria-label="Email"><i class="fa fa-envelope" aria-hidden="true"></i></a>
+        <a href={t.social.linkedin} class="linkedin" aria-label="LinkedIn"><i class="bx bxl-linkedin" aria-hidden="true"></i></a>
+        <a href={t.social.teams} class="twitter" aria-label="Microsoft Teams" target="_blank" rel="noopener noreferrer"
+          ><i class="bx bxl-microsoft-teams" aria-hidden="true"></i></a
+        >
+        <a href={t.social.github} class="github" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <button
+          type="button"
+          class="vcard-qr-trigger"
+          aria-label={t.contactCard.openQr}
+          aria-haspopup="dialog"
+          aria-controls="vcardModal"
+          data-vcard-open
+        >
+          <i class="bx bx-qr" aria-hidden="true"></i>
+        </button>
       </div>
     </div>
 
@@ -86,3 +100,65 @@ const switchHref = withBase(t.nav.switchLangHref);
     </nav>
   </div>
 </header>
+
+<div
+  id="vcardModal"
+  class="vcard-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="vcardModalTitle"
+  hidden
+>
+  <div class="vcard-modal-backdrop" data-vcard-close tabindex="-1"></div>
+  <div class="vcard-modal-panel">
+    <button type="button" class="vcard-modal-close" data-vcard-close aria-label={t.contactCard.close}>
+      <i class="bx bx-x" aria-hidden="true"></i>
+    </button>
+    <h2 id="vcardModalTitle" class="vcard-modal-title">{t.contactCard.title}</h2>
+    <p class="vcard-modal-hint">{t.contactCard.hint}</p>
+    <img
+      class="vcard-modal-qr"
+      src={vcardQrHref}
+      alt={t.contactCard.openQr}
+      width="328"
+      height="328"
+      loading="lazy"
+      decoding="async"
+    />
+    <a class="vcard-modal-download" href={vcardHref} download="raul-ripolles.vcf">
+      <i class="bx bx-download" aria-hidden="true"></i>
+      {t.contactCard.download}
+    </a>
+  </div>
+</div>
+
+<script is:inline>
+  (function () {
+    var modal = document.getElementById('vcardModal');
+    if (!modal) return;
+    var openBtn = document.querySelector('[data-vcard-open]');
+    var lastFocus = null;
+
+    function openModal() {
+      lastFocus = document.activeElement;
+      modal.hidden = false;
+      document.body.classList.add('vcard-modal-open');
+      var closeBtn = modal.querySelector('.vcard-modal-close');
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeModal() {
+      modal.hidden = true;
+      document.body.classList.remove('vcard-modal-open');
+      if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+    }
+
+    if (openBtn) openBtn.addEventListener('click', openModal);
+    modal.querySelectorAll('[data-vcard-close]').forEach(function (el) {
+      el.addEventListener('click', closeModal);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !modal.hidden) closeModal();
+    });
+  })();
+</script>

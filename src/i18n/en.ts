@@ -19,6 +19,13 @@ export const en: Dictionary = {
     imageAlt: 'Profile photo of Raúl Ripollés García',
   },
   social: es.social,
+  contactCard: {
+    openQr: 'Contact QR code',
+    title: 'Save contact',
+    hint: 'Scan the QR to add the vCard on your phone, or download it.',
+    download: 'Download vCard',
+    close: 'Close',
+  },
   nav: {
     home: 'Home',
     about: 'Profile',
@@ -71,7 +78,7 @@ export const en: Dictionary = {
       {
         question: 'How can I contact him?',
         answer:
-          'r.ripolles@hotmail.com · +34 644 496 436 · LinkedIn and GitHub on this site. CV in the sidebar.',
+          'r.ripolles@hotmail.com · +34 644 496 436 · LinkedIn, GitHub and Teams on this site. QR/vCard in the sidebar. Downloadable CV.',
       },
     ],
   },
