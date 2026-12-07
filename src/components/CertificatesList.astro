@@ -20,7 +20,8 @@ const microsoftId = `${accordionId}-ms`;
 
 {
   featured.map((item) => (
-    <div class="resume-item resume-item-featured">
+    <div class="resume-item resume-item-featured resume-item-cert">
+      <span class="resume-marker" aria-hidden="true"><i class="bx bx-award"></i></span>
       <h4>{item.title}</h4>
       <h5>{item.period}</h5>
       <p>
@@ -39,7 +40,8 @@ const microsoftId = `${accordionId}-ms`;
 
 {
   more.length > 0 && (
-    <div class="resume-item resume-item-accordion">
+    <div class="resume-item resume-item-accordion resume-item-cert">
+      <span class="resume-marker" aria-hidden="true"><i class="bx bx-certification"></i></span>
       <div class="accordion" id={moreId}>
         <div class="accordion-item">
           <h2 class="accordion-header" id={`${moreId}-heading`}>
@@ -90,7 +92,8 @@ const microsoftId = `${accordionId}-ms`;
 
 {
   microsoft.length > 0 && (
-    <div class="resume-item resume-item-accordion">
+    <div class="resume-item resume-item-accordion resume-item-cert">
+      <span class="resume-marker" aria-hidden="true"><i class="bx bx-certification"></i></span>
       <div class="accordion" id={microsoftId}>
         <div class="accordion-item">
           <h2 class="accordion-header" id={`${microsoftId}-heading`}>

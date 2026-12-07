@@ -14,7 +14,8 @@ const r = t.resume;
 <h3 class="resume-title">{r.educationTitle}</h3>
 {
   r.education.map((item) => (
-    <div class="resume-item">
+    <div class="resume-item resume-item-edu">
+      <span class="resume-marker" aria-hidden="true"><i class="bi bi-mortarboard-fill"></i></span>
       <h4>{item.title}</h4>
       <h5>{item.period}</h5>
       <p>

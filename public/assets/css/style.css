@@ -778,7 +778,7 @@ section {
 }
 
 .resume .resume-item {
-  padding: 0 0 20px 20px;
+  padding: 0 0 20px 28px;
   margin-top: -2px;
   border-left: 2px solid #1f5297;
   position: relative;
@@ -817,24 +817,46 @@ section {
 }
 
 .resume .resume-item::before {
-  content: "";
+  content: none;
+}
+
+.resume .resume-marker {
   position: absolute;
-  width: 16px;
-  height: 16px;
-  border-radius: 50px;
-  left: -9px;
+  left: -15px;
   top: 0;
-  background: #fff;
-  border: 2px solid #1f5297;
+  z-index: 1;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #1f5297;
+  color: #fff;
+  font-size: 0.85rem;
+  line-height: 1;
+  box-shadow: 0 0 0 3px #f5f8fd;
+}
+
+.resume .resume-marker i {
+  line-height: 1;
 }
 
 .resume .resume-item-featured {
   border-left-color: var(--color-accent);
 }
 
-.resume .resume-item-featured::before {
-  border-color: var(--color-accent);
-  background: var(--color-accent-soft);
+.resume .resume-item-featured .resume-marker,
+.resume .resume-item-cert .resume-marker {
+  background: var(--color-accent);
+}
+
+.resume .resume-item-job .resume-marker {
+  background: #1278a8;
+}
+
+.resume .resume-item-edu .resume-marker {
+  background: #1f5297;
 }
 
 .resume .resume-item-featured h4 {
