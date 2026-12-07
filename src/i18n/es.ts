@@ -258,6 +258,7 @@ export const es: Dictionary = {
           'assets/img/juntum/juntum-presupuesto.webp',
           'assets/img/juntum/juntum-vencimientos.webp',
         ],
+        demo: 'https://juntum.serefor.com',
       },
       {
         filter: 'filter-web',
