@@ -213,6 +213,7 @@ export const es: Dictionary = {
     filterApps: 'Apps',
     openGallery: 'Ver galería',
     demo: 'Demo',
+    web: 'Web',
     closeGallery: 'Cerrar galería',
     projects: [
       {
@@ -236,6 +237,7 @@ export const es: Dictionary = {
           'assets/img/pills/pills-perfil.webp',
         ],
         demo: 'assets/img/pills/pills-med.mp4?v=2',
+        web: 'https://pills.serefor.com',
       },
       {
         filter: 'filter-app',

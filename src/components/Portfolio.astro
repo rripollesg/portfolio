@@ -93,6 +93,11 @@ const isVideoDemo = (demo?: string) =>
                         {p.demo}
                       </a>
                     )}
+                    {project.web && (
+                      <a href={project.web} target="_blank" rel="noopener noreferrer">
+                        {p.web}
+                      </a>
+                    )}
                   </div>
                 </div>
               </article>
