@@ -40,6 +40,10 @@ export const es: Dictionary = {
     shortName: 'Raúl Ripollés',
     role: 'Consultor & Desarrollador Web.',
     imageAlt: 'Foto de perfil de Raúl Ripollés García',
+    // Cambia a 'busy' cuando tengas trabajo (punto rojo)
+    availability: 'available',
+    availableLabel: 'Disponible',
+    busyLabel: 'No disponible',
   },
   social: {
     phone: 'tel:+34644496436',
@@ -332,11 +336,11 @@ export const es: Dictionary = {
   skills: {
     title: 'Habilidades',
     tabs: [
-      { id: 'FRONTEND', label: 'FRONTEND' },
-      { id: 'BACKEND', label: 'BACKEND' },
-      { id: 'IA', label: 'IA / LLMS' },
-      { id: 'HERRAMIENTAS', label: 'HERRAMIENTAS' },
-      { id: 'APRENDIENDO', label: 'APRENDIENDO' },
+      { id: 'FRONTEND', label: 'Frontend' },
+      { id: 'BACKEND', label: 'Backend' },
+      { id: 'IA', label: 'IA' },
+      { id: 'HERRAMIENTAS', label: 'Tools' },
+      { id: 'APRENDIENDO', label: 'Learning' },
     ],
     groups: {
       FRONTEND: [

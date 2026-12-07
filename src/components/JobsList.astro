@@ -12,7 +12,8 @@ const jobs = t.resume.jobs;
 <h3 class="resume-title">{t.resume.experienceTitle}</h3>
 {
   jobs.map((job) => (
-    <div class="resume-item">
+    <div class="resume-item resume-item-job">
+      <span class="resume-marker" aria-hidden="true"><i class="bx bx-briefcase"></i></span>
       <h4>{job.title}</h4>
       <h5>{job.period}</h5>
       <p>

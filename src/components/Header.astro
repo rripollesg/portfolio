@@ -12,6 +12,8 @@ const homeHref = locale === 'es' ? withBase('/') : withBase('/en/');
 const switchHref = withBase(t.nav.switchLangHref);
 const vcardHref = withBase(t.social.vcard);
 const vcardQrHref = withBase(t.social.vcardQr);
+const status = t.profile.availability;
+const statusLabel = status === 'available' ? t.profile.availableLabel : t.profile.busyLabel;
 ---
 
 <i class="bi bi-list mobile-nav-toggle d-xl-none" role="button" tabindex="0" aria-label="Menu"></i>
@@ -19,16 +21,24 @@ const vcardQrHref = withBase(t.social.vcardQr);
 <header id="header">
   <div class="d-flex flex-column">
     <div class="profile">
-      <img
-        src={`${withBase('assets/img/profile3-img.webp')}?v=6.0.21`}
-        alt={t.profile.imageAlt}
-        class="img-fluid rounded-circle"
-        width="512"
-        height="512"
-        loading="eager"
-        fetchpriority="high"
-        decoding="async"
-      />
+      <div class="profile-photo">
+        <img
+          src={`${withBase('assets/img/profile3-img.webp')}?v=6.0.21`}
+          alt={t.profile.imageAlt}
+          class="img-fluid rounded-circle"
+          width="512"
+          height="512"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <span
+          class:list={['profile-status', `is-${status}`]}
+          role="status"
+          aria-label={statusLabel}
+          title={statusLabel}
+        ></span>
+      </div>
       <h1 class="text-light"><a href={homeHref}>{t.profile.name}</a></h1>
       <div class="social-links mt-3 text-center">
         <a href={t.social.phone} class="facebook" aria-label="Phone"><i class="bx bx-phone" aria-hidden="true"></i></a>
