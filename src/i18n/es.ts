@@ -213,6 +213,7 @@ export const es: Dictionary = {
     filterApps: 'Apps',
     openGallery: 'Ver galería',
     demo: 'Demo',
+    web: 'Web',
     closeGallery: 'Cerrar galería',
     projects: [
       {
@@ -236,6 +237,7 @@ export const es: Dictionary = {
           'assets/img/pills/pills-perfil.webp',
         ],
         demo: 'assets/img/pills/pills-med.mp4?v=2',
+        web: 'https://pills.serefor.com',
       },
       {
         filter: 'filter-app',
@@ -258,6 +260,7 @@ export const es: Dictionary = {
           'assets/img/juntum/juntum-presupuesto.webp',
           'assets/img/juntum/juntum-vencimientos.webp',
         ],
+        demo: 'https://juntum.serefor.com',
       },
       {
         filter: 'filter-web',

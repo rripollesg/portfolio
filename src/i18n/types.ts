@@ -26,6 +26,8 @@ export type PortfolioProject = {
   cover: string;
   gallery: string[];
   demo?: string;
+  /** External site / live web URL (kept separate from video demos) */
+  web?: string;
   /** phone = mobile screenshot framing; web = full-bleed cover */
   layout?: 'phone' | 'web';
 };
@@ -126,6 +128,7 @@ export type Dictionary = {
     filterApps: string;
     openGallery: string;
     demo: string;
+    web: string;
     closeGallery: string;
     projects: PortfolioProject[];
   };

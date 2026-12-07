@@ -25,8 +25,8 @@
 
 ## Projects
 
-- Pills: Flutter health app (medications, vitals, clinical diary)
-- Juntum: Next.js PWA for homeowners associations (incidents, fees, meetings, bookings)
+- Pills: Flutter health app (medications, vitals, clinical diary) — https://pills.serefor.com
+- Juntum: Next.js PWA for homeowners associations (incidents, fees, meetings, bookings) — https://juntum.serefor.com
 - Ladmin Panel: Laravel admin (tickets, appointments, clock-in, CRM, marketing)
 - AnswerLift: WordPress plugin for SEO, GEO (llms.txt) and AEO
 - Virtual Assistant WordPress: voice assistant with AI providers
