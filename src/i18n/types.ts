@@ -91,6 +91,8 @@ export type Dictionary = {
   about: {
     title: string;
     headline: string;
+    experienceLabel: string;
+    experienceValue: string;
     locationLabel: string;
     locationValue: string;
     extraLabel: string;

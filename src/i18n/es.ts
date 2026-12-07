@@ -77,6 +77,8 @@ export const es: Dictionary = {
   about: {
     title: 'Perfil',
     headline: 'Consultor & Desarrollador Web.',
+    experienceLabel: 'Experiencia:',
+    experienceValue: '+8 años',
     locationLabel: 'Localización:',
     locationValue: 'Valencia / Madrid, ES | Remoto',
     extraLabel: 'Competencias clave:',
