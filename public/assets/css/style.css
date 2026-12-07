@@ -842,7 +842,8 @@ section {
   line-height: 1;
 }
 
-.resume .resume-item-featured {
+.resume .resume-item-featured,
+.resume .resume-item-cert {
   border-left-color: var(--color-accent);
 }
 
