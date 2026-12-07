@@ -17,6 +17,9 @@ export const en: Dictionary = {
     shortName: 'Raúl Ripollés',
     role: 'Consultant & Web Developer.',
     imageAlt: 'Profile photo of Raúl Ripollés García',
+    availability: es.profile.availability,
+    availableLabel: 'Available',
+    busyLabel: 'Unavailable',
   },
   social: es.social,
   contactCard: {

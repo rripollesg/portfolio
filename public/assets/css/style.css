@@ -117,10 +117,14 @@ h6 {
   z-index: 0;
 }
 
-#header .profile img {
+#header .profile-photo {
   position: relative;
   z-index: 1;
+  width: 120px;
   margin: 15px auto;
+}
+
+#header .profile img {
   display: block;
   width: 120px;
   border: 3px solid rgba(42, 157, 143, 0.45);
@@ -130,11 +134,31 @@ h6 {
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-#header .profile img:hover {
+#header .profile-photo:hover img {
   border-color: rgba(42, 157, 143, 0.85);
   box-shadow:
     0 0 0 7px rgba(42, 157, 143, 0.14),
     0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+#header .profile-status {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid #040b14;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.25);
+  pointer-events: none;
+}
+
+#header .profile-status.is-available {
+  background: #2ecc71;
+}
+
+#header .profile-status.is-busy {
+  background: #e74c3c;
 }
 
 #header .profile h1 {

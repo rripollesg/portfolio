@@ -54,6 +54,10 @@ export type Dictionary = {
     shortName: string;
     role: string;
     imageAlt: string;
+    /** available = verde; busy = rojo (cuando tenga trabajo) */
+    availability: 'available' | 'busy';
+    availableLabel: string;
+    busyLabel: string;
   };
   social: {
     phone: string;

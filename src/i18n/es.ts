@@ -40,6 +40,10 @@ export const es: Dictionary = {
     shortName: 'Raúl Ripollés',
     role: 'Consultor & Desarrollador Web.',
     imageAlt: 'Foto de perfil de Raúl Ripollés García',
+    // Cambia a 'busy' cuando tengas trabajo (punto rojo)
+    availability: 'available',
+    availableLabel: 'Disponible',
+    busyLabel: 'No disponible',
   },
   social: {
     phone: 'tel:+34644496436',
