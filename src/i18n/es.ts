@@ -77,8 +77,6 @@ export const es: Dictionary = {
   about: {
     title: 'Perfil',
     headline: 'Consultor & Desarrollador Web.',
-    birthLabel: 'Fecha Nacimiento:',
-    birthValue: '06/11/1992',
     locationLabel: 'Localización:',
     locationValue: 'Valencia / Madrid, ES | Remoto',
     extraLabel: 'Competencias clave:',
@@ -90,7 +88,6 @@ export const es: Dictionary = {
     ],
     summary:
       'Especializado en administración de sistemas, bases de datos e infraestructuras críticas. Experiencia en entornos sanitarios de alta disponibilidad, seguridad y automatización. Acostumbrado a trabajar con equipos multidisciplinares y proyectos de gran escala.',
-    showBirth: true,
   },
   faq: {
     title: 'Preguntas frecuentes',

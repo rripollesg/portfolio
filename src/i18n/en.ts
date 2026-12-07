@@ -46,8 +46,6 @@ export const en: Dictionary = {
   about: {
     title: 'Profile',
     headline: 'Consultant & Web Developer.',
-    birthLabel: 'Birth date:',
-    birthValue: '06/11/1992',
     locationLabel: 'Location:',
     locationValue: 'Valencia / Madrid, ES | Remote',
     extraLabel: 'Key competencies:',
@@ -59,7 +57,6 @@ export const en: Dictionary = {
     ],
     summary:
       'Specialized in systems administration, databases, and critical infrastructures. Experience in high-availability healthcare environments, security, and automation. Accustomed to working with multidisciplinary teams and large-scale projects.',
-    showBirth: false,
   },
   faq: {
     title: 'FAQ',

@@ -91,14 +91,11 @@ export type Dictionary = {
   about: {
     title: string;
     headline: string;
-    birthLabel: string;
-    birthValue: string;
     locationLabel: string;
     locationValue: string;
     extraLabel: string;
     extras: string[];
     summary: string;
-    showBirth: boolean;
   };
   faq: {
     title: string;
