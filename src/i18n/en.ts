@@ -326,11 +326,11 @@ export const en: Dictionary = {
   skills: {
     title: 'Skills',
     tabs: [
-      { id: 'FRONTEND', label: 'FRONTEND' },
-      { id: 'BACKEND', label: 'BACKEND' },
-      { id: 'IA', label: 'AI / LLMS' },
-      { id: 'HERRAMIENTAS', label: 'TOOLS' },
-      { id: 'APRENDIENDO', label: 'LEARNING' },
+      { id: 'FRONTEND', label: 'Frontend' },
+      { id: 'BACKEND', label: 'Backend' },
+      { id: 'IA', label: 'AI' },
+      { id: 'HERRAMIENTAS', label: 'Tools' },
+      { id: 'APRENDIENDO', label: 'Learning' },
     ],
     groups: es.skills.groups,
     languagesTitle: 'Languages',

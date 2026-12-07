@@ -1577,18 +1577,45 @@ body.portfolio-modal-open {
   width: 100%;
 }
 
-.skills .nav-tabs {
-  border-bottom: 1px solid #dee2e6;
+.skills-tab-menu {
+  margin-bottom: 0.25rem;
 }
 
-.skills .nav-tabs .nav-link {
-  font-size: 0.9rem;
-  padding: 0.5rem 0.75rem;
+.skills .skills-pills {
+  gap: 0.4rem;
+  border-bottom: none;
+}
+
+.skills .skills-pills .nav-item {
+  margin: 0;
+}
+
+.skills .skills-pills .nav-link {
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  color: var(--color-muted);
+  background: #eef3f8;
+  border: 1px solid transparent;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.skills .skills-pills .nav-link:hover {
+  color: var(--color-ink-soft);
+  background: #e4ebf2;
+}
+
+.skills .skills-pills .nav-link.active {
+  color: #fff;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
 }
 
 .skills-icons-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(4.5rem, 1fr));
   gap: 1rem 0.75rem;
   width: 100%;
   justify-items: center;
@@ -1630,13 +1657,14 @@ body.portfolio-modal-open {
 }
 
 @media (max-width: 575.98px) {
-  .skills .nav-tabs .nav-link {
-    font-size: 0.8rem;
-    padding: 0.4rem 0.55rem;
+  .skills .skills-pills .nav-link {
+    font-size: 0.78rem;
+    padding: 0.35rem 0.65rem;
   }
 
   .skills-icons-grid {
-    gap: 1.1rem 0.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(3.75rem, 1fr));
+    gap: 0.9rem 0.5rem;
   }
 }
 

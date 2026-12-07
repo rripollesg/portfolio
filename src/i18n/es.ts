@@ -336,11 +336,11 @@ export const es: Dictionary = {
   skills: {
     title: 'Habilidades',
     tabs: [
-      { id: 'FRONTEND', label: 'FRONTEND' },
-      { id: 'BACKEND', label: 'BACKEND' },
-      { id: 'IA', label: 'IA / LLMS' },
-      { id: 'HERRAMIENTAS', label: 'HERRAMIENTAS' },
-      { id: 'APRENDIENDO', label: 'APRENDIENDO' },
+      { id: 'FRONTEND', label: 'Frontend' },
+      { id: 'BACKEND', label: 'Backend' },
+      { id: 'IA', label: 'IA' },
+      { id: 'HERRAMIENTAS', label: 'Tools' },
+      { id: 'APRENDIENDO', label: 'Learning' },
     ],
     groups: {
       FRONTEND: [
