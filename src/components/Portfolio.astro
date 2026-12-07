@@ -75,6 +75,9 @@ const isVideoDemo = (demo?: string) =>
                       decoding="async"
                     />
                   )}
+                  {project.tech[0] && (
+                    <span class="portfolio-tech-badge">{project.tech[0]}</span>
+                  )}
                 </div>
                 <div class="portfolio-card-body">
                   <span class="portfolio-badge">{project.badge}</span>
