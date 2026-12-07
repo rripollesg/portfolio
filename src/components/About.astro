@@ -21,14 +21,10 @@ const a = t.about;
         <div class="row gy-4">
           <div class="col-lg-5">
             <ul class="about-meta" role="list">
-              {
-                a.showBirth && (
-                  <li role="listitem">
-                    <i class="fa-regular fa-calendar" aria-hidden="true"></i>{' '}
-                    <strong>{a.birthLabel}</strong> <span>{a.birthValue}</span>
-                  </li>
-                )
-              }
+              <li role="listitem">
+                <i class="fa-solid fa-briefcase" aria-hidden="true"></i>{' '}
+                <strong>{a.experienceLabel}</strong> {a.experienceValue}
+              </li>
               <li role="listitem">
                 <i class="fa-solid fa-location-dot" aria-hidden="true"></i>{' '}
                 <strong>{a.locationLabel}</strong> {a.locationValue}
